@@ -157,6 +157,10 @@ a:hover {
   gap: 24px;
 }
 
+.project-grid.project-grid-supporting {
+  grid-template-columns: minmax(0, 560px);
+}
+
 .card {
   display: flex;
   flex-direction: column;
@@ -169,6 +173,11 @@ a:hover {
 
 .card:hover {
   transform: translateY(-4px);
+}
+
+.card-supporting {
+  background-color: #171d27;
+  border-color: #263141;
 }
 
 .card-image {
